@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body {
+    background-color: #fefefe;
+
+}
+
+.content {
+    margin: 120px;
+    /* width: 900px; */
+    margin-bottom: 240px;
+}
+
+h3 {
+
+    font-size: 40px;
+    margin: 120px 0px 8px;
+}
+
+p {
+    color: rgb(146, 146, 146);
+    font-size: 24px;
+    margin-bottom: 70px;
+}
+
+.grid {
+    width: 90%;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(8, auto);
+    grid-template-rows: repeat(14, auto);
+    /* grid-template-areas:
+    "card1 card1 card1 card2 card2 card3 card3" ; */
+    gap: 20px;
+}
+
+.grid .card.card1 {
+    grid-area: 1/1/4/4;
+    background: linear-gradient(to right,#0a9396,#83c5be);
+    
+}
+
+.grid .card.card2 {
+    grid-area: 1/4/11/6;
+    /* height: 480px; */
+    background-color: #2b2d42;
+    
+}
+
+.grid .card.card3 {
+    grid-area: 1/6/11/8;
+    background: linear-gradient(to right,#e29578,#e9d8a6);
+    
+}
+
+.grid .card.card4 {
+    grid-area: 5/1/14/3;
+    background: linear-gradient(to right,#00b4d8,#90e0ef);
+    
+}
+
+.grid .card.card5 {
+    grid-area: 5/3/14/4;
+    background: linear-gradient(to right,#f4acb7,#ffcad4);
+}
+
+.grid .card.card6 {
+    grid-area: 11/4/14/8;
+    background: linear-gradient(to right,#5390d9,#56cfe1);
+}
+
+.card {
+    /* width: 400px;
+    height: 300px; */
+    border-radius: 18px;
+    padding: 20px;
+    position: relative;
+}
+
+.card span {
+    color: #ffffff;
+}
+
+.card h4 {
+    font-size: 32px;
+    margin-top: 8px;
+    width: 270px;
+}
+.card{
+    z-index: -1;
+}
+.card .img {
+    position: absolute;
+}
+.card .img img {
+    width: 100%;
+    max-width: 100%;
+}
+.card.card1 .img {
+    right: 0px;
+    top: 20px;
+    width: 200px;
+    height: 200px;
+}
+.grid .card.card2 .img {
+    bottom: 0px;
+    right: 0px;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    z-index: 1;
+    
+}
+.card.card3 .img {
+    right: 0px;
+    bottom: -70px;
+    width: 300px;
+    /* height: 300px; */
+}
+.card.card4 .img {
+    right: -20px;
+    bottom: 0px;
+    width: 200px;
+    /* height: 300px; */
+}
+.card.card5 .img {
+    right: 0px;
+    bottom: -20px;
+    width: 200px;
+    /* height: 300px; */
+}
+.card.card6 .img {
+    right: 0px;
+    bottom: 0px;
+    width: 200px;
+    /* height: 300px; */
+}
+.card button {
+    border-radius: 8px;
+    padding: 10px;
+    border: navajowhite;
+    margin-top: 100px;
+    z-index: 2;
+}
+.card.card2 button,.card.card3 button,.card.card5 button{
+  margin-top: 40px;
+}
+.card button a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #000;
+}
+.card.card2 h4{
+    color: #ffffff;
+}
